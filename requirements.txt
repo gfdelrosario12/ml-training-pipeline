@@ -1,0 +1,25 @@
+# Core YOLOv8
+ultralytics==8.1.0
+
+# Image and video handling
+opencv-python>=4.8.0
+Pillow>=10.0.0
+
+# Progress bars
+tqdm>=4.65.0
+
+# Scientific packages (optional but useful)
+numpy>=1.27.0
+pandas>=2.1.0
+
+# Data augmentation / visualization
+matplotlib>=3.8.0
+seaborn>=0.12.2
+
+# Optional: for exporting to TFLite / TorchScript / TensorRT
+torch>=2.1.0
+onnx>=1.15.0
+onnxruntime>=1.16.0
+
+# Optional: for GPU acceleration
+# torch with cuda support should match your system: https://pytorch.org/get-started/locally/
